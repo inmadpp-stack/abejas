@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260507200503WDGBBE</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260507200503WM919J</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA las abejas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778175016721</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-movrhrzo-gfcf1vaye</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzo-gfcf1vaye</odePageId>
+      <odeBlockId>block-1777928328924-e466ww7mi</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzo-gfcf1vaye</odePageId>
+          <odeBlockId>block-1777928328924-e466ww7mi</odeBlockId>
+          <odeIdeviceId>idevice-1777928328922-hfz6vwo9j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd></dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>gran grupo</dd></div></dl><p>SOS Abejas en extinción</p>
+<p>Bienvenidos y bienvenidas a esta Situación de Aprendizaje en la que nos convertiremos en verdaderos defensores de las abejas.</p>
+<p>Las abejas son fundamentales para la vida en nuestro planeta, ya que permiten la polinización de muchas plantas y cultivos. Sin ellas, gran parte de los alimentos que consumimos desaparecerían y el equilibrio de los ecosistemas se vería gravemente afectado.</p>
+<p>Sin embargo, en los últimos años su población está disminuyendo debido a diferentes causas relacionadas con la actividad humana.</p>
+<p>A lo largo de este proyecto, investigaremos qué está ocurriendo, analizaremos sus consecuencias y propondremos soluciones para ayudar a protegerlas.</p>
+<p>Trabajaremos en equipo, desarrollaremos nuestra creatividad y aprenderemos cómo nuestras acciones pueden contribuir al cuidado del medio ambiente.</p>
+<p>¿Estás preparado o preparada para salvar a las abejas?<br /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777928328922-hfz6vwo9j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"gran grupo","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd></dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>gran grupo</dd></div></dl><p>SOS Abejas en extinción</p>\n<p>Bienvenidos y bienvenidas a esta Situación de Aprendizaje en la que nos convertiremos en verdaderos defensores de las abejas.</p>\n<p>Las abejas son fundamentales para la vida en nuestro planeta, ya que permiten la polinización de muchas plantas y cultivos. Sin ellas, gran parte de los alimentos que consumimos desaparecerían y el equilibrio de los ecosistemas se vería gravemente afectado.</p>\n<p>Sin embargo, en los últimos años su población está disminuyendo debido a diferentes causas relacionadas con la actividad humana.</p>\n<p>A lo largo de este proyecto, investigaremos qué está ocurriendo, analizaremos sus consecuencias y propondremos soluciones para ayudar a protegerlas.</p>\n<p>Trabajaremos en equipo, desarrollaremos nuestra creatividad y aprenderemos cómo nuestras acciones pueden contribuir al cuidado del medio ambiente.</p>\n<p>¿Estás preparado o preparada para salvar a las abejas?<br /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzq-qtk89upq7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzq-qtk89upq7</odePageId>
+      <odeBlockId>block-1777928704682-pgu8hcgue</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzq-qtk89upq7</odePageId>
+          <odeBlockId>block-1777928704682-pgu8hcgue</odeBlockId>
+          <odeIdeviceId>idevice-1777928704678-id7iow2q2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>- Centro de interés o temática: Las abejas<br />- Nivel al que va dirigido: 2º ciclo de Educación Infantil. 2º nivel (4 años)<br />- Temporalización aproximada: 17 sesiones<br />- Materia o materias implicadas: 3 áreas de Educación infantil (Crecimiento en Armonía, Descubrimiento y Exploración del Entorno, y Comunicación y Representación de la Realidad).<br />- Idioma: castellano<br />- Descripción general de lo que se pretende que el alumnado aprenda o trabaje: Se pretende concienciar al alumnado sobre la necesidad de cambiar los hábitos humanos con el fin de mantener y aumentar la población de abejas que permiten que exista biodiversidad y, por tanto, para el mantenimiento de la vida humana y animal. Para ello, deberán:<br />* Conocer el papel fundamental de las abejas en el ecosistema, especialmente su función como polinizadoras y su importancia para la producción de alimentos y el mantenimiento de la biodiversidad.<br />* Identificar las principales causas del descenso de la población de abejas, como el uso de pesticidas, la pérdida de hábitat, el cambio climático o determinadas prácticas agrícolas.<br />* Desarrollar actitudes de respeto y cuidado hacia los seres vivos, comprendiendo la relación entre las acciones humanas y el equilibrio de la naturaleza.<br />* Adquirir hábitos y conductas responsables que favorezcan la protección de las abejas, como plantar flores que favorezcan la polinización, evitar el uso de productos químicos dañinos o cuidar los espacios naturales.<br />* Participar activamente en propuestas de mejora del entorno, elaborando campañas de sensibilización, carteles informativos o pequeños proyectos que promuevan la protección de las abejas en su entorno cercano.<br />De este modo, el alumnado no solo adquirirá conocimientos científicos básicos sobre las abejas y la biodiversidad, sino que también desarrollará competencias relacionadas con la conciencia ambiental, la responsabilidad social y el trabajo cooperativo, comprendiendo que sus acciones pueden contribuir al cuidado del planeta.<br /></p>
+<p>- Justificación: La situación de aprendizaje “SOS Abejas en extinción” está orientada a la adquisición de aprendizajes competenciales relativos al conocimiento y respeto de las abejas, así como establecer hábitos de protección de las mismas para el cuidado del ecosistema.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777928704678-id7iow2q2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>- Centro de interés o temática: Las abejas<br />- Nivel al que va dirigido: 2º ciclo de Educación Infantil. 2º nivel (4 años)<br />- Temporalización aproximada: 17 sesiones<br />- Materia o materias implicadas: 3 áreas de Educación infantil (Crecimiento en Armonía, Descubrimiento y Exploración del Entorno, y Comunicación y Representación de la Realidad).<br />- Idioma: castellano<br />- Descripción general de lo que se pretende que el alumnado aprenda o trabaje: Se pretende concienciar al alumnado sobre la necesidad de cambiar los hábitos humanos con el fin de mantener y aumentar la población de abejas que permiten que exista biodiversidad y, por tanto, para el mantenimiento de la vida humana y animal. Para ello, deberán:<br />* Conocer el papel fundamental de las abejas en el ecosistema, especialmente su función como polinizadoras y su importancia para la producción de alimentos y el mantenimiento de la biodiversidad.<br />* Identificar las principales causas del descenso de la población de abejas, como el uso de pesticidas, la pérdida de hábitat, el cambio climático o determinadas prácticas agrícolas.<br />* Desarrollar actitudes de respeto y cuidado hacia los seres vivos, comprendiendo la relación entre las acciones humanas y el equilibrio de la naturaleza.<br />* Adquirir hábitos y conductas responsables que favorezcan la protección de las abejas, como plantar flores que favorezcan la polinización, evitar el uso de productos químicos dañinos o cuidar los espacios naturales.<br />* Participar activamente en propuestas de mejora del entorno, elaborando campañas de sensibilización, carteles informativos o pequeños proyectos que promuevan la protección de las abejas en su entorno cercano.<br />De este modo, el alumnado no solo adquirirá conocimientos científicos básicos sobre las abejas y la biodiversidad, sino que también desarrollará competencias relacionadas con la conciencia ambiental, la responsabilidad social y el trabajo cooperativo, comprendiendo que sus acciones pueden contribuir al cuidado del planeta.<br /></p>\n<p>- Justificación: La situación de aprendizaje “SOS Abejas en extinción” está orientada a la adquisición de aprendizajes competenciales relativos al conocimiento y respeto de las abejas, así como establecer hábitos de protección de las mismas para el cuidado del ecosistema.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzq-hahsdp6vp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzq-hahsdp6vp</odePageId>
+      <odeBlockId>block-1778175619910-2gu1voneo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzq-hahsdp6vp</odePageId>
+          <odeBlockId>block-1778175619910-2gu1voneo</odeBlockId>
+          <odeIdeviceId>idevice-1778175619906-9aj9k5w4a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/abejas.jpg.jpg" title="abejas" width="621" height="874" alt="abejas" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778175619906-9aj9k5w4a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/abejas.jpg.jpg\" title=\"abejas\" width=\"621\" height=\"874\" alt=\"abejas\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzr-4r4w1eb1h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzr-4r4w1eb1h</odePageId>
+      <odeBlockId>block-1777929043602-z54g0sro5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzr-4r4w1eb1h</odePageId>
+          <odeBlockId>block-1777929043602-z54g0sro5</odeBlockId>
+          <odeIdeviceId>idevice-1777929043599-e64qyjn00</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la realización del producto final de la Situación de Aprendizaje, que consiste en una campaña de concienciación sobre la importancia de proteger a las abejas, se propone utilizar la grabación de vídeos con técnica de croma (chroma key) mediante herramientas sencillas de grabación y edición de vídeo, como iMovie o Chromavid.</p>
+<p>El objetivo de utilizar esta herramienta es que el alumnado pueda expresar oralmente lo que ha aprendido durante el proyecto, grabando pequeños mensajes de sensibilización sobre la importancia de cuidar a las abejas y proteger el medio ambiente. Para ello, los niños y niñas podrán colocarse delante de un fondo verde (chroma) y aparecer posteriormente en escenarios relacionados con la naturaleza, flores o colmenas, mientras transmiten mensajes sencillos como “Cuidemos a las abejas”, “Plantemos flores” o “Las abejas ayudan a la naturaleza”.</p>
+<p>La elección de esta herramienta se justifica porque el vídeo es un formato muy motivador y adecuado para alumnado de Educación Infantil, ya que permite trabajar principalmente la expresión oral, la comunicación y la creatividad. Además, el uso del chroma resulta muy visual y atractivo, facilitando que los niños y niñas se sientan protagonistas de la campaña de concienciación. Por otra parte, se trata de una herramienta sencilla que puede utilizarse con tablets o dispositivos móviles disponibles en el centro, siendo el profesorado quien gestione la parte técnica. De esta manera, el alumnado participa activamente en la creación de un producto final significativo, que puede compartirse posteriormente con las familias o difundirse en el centro educativo para sensibilizar sobre la importancia de proteger a las abejas y cuidar la biodiversidad. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777929043599-e64qyjn00","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la realización del producto final de la Situación de Aprendizaje, que consiste en una campaña de concienciación sobre la importancia de proteger a las abejas, se propone utilizar la grabación de vídeos con técnica de croma (chroma key) mediante herramientas sencillas de grabación y edición de vídeo, como iMovie o Chromavid.</p>\n<p>El objetivo de utilizar esta herramienta es que el alumnado pueda expresar oralmente lo que ha aprendido durante el proyecto, grabando pequeños mensajes de sensibilización sobre la importancia de cuidar a las abejas y proteger el medio ambiente. Para ello, los niños y niñas podrán colocarse delante de un fondo verde (chroma) y aparecer posteriormente en escenarios relacionados con la naturaleza, flores o colmenas, mientras transmiten mensajes sencillos como “Cuidemos a las abejas”, “Plantemos flores” o “Las abejas ayudan a la naturaleza”.</p>\n<p>La elección de esta herramienta se justifica porque el vídeo es un formato muy motivador y adecuado para alumnado de Educación Infantil, ya que permite trabajar principalmente la expresión oral, la comunicación y la creatividad. Además, el uso del chroma resulta muy visual y atractivo, facilitando que los niños y niñas se sientan protagonistas de la campaña de concienciación. Por otra parte, se trata de una herramienta sencilla que puede utilizarse con tablets o dispositivos móviles disponibles en el centro, siendo el profesorado quien gestione la parte técnica. De esta manera, el alumnado participa activamente en la creación de un producto final significativo, que puede compartirse posteriormente con las familias o difundirse en el centro educativo para sensibilizar sobre la importancia de proteger a las abejas y cuidar la biodiversidad. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzs-6z9idexv8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzs-6z9idexv8</odePageId>
+      <odeBlockId>block-1777931455682-idd9l3wfn</odeBlockId>
+      <blockName>herramientas de curación de contenidos para el docente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzs-6z9idexv8</odePageId>
+          <odeBlockId>block-1777931455682-idd9l3wfn</odeBlockId>
+          <odeIdeviceId>idevice-1777931455679-4b0nqnuwl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Enlaces con herramientas, apps, tutoriales, que el/la docente utiliza en el día a día en la gestión de su aula.</p>
+<p><a href="https://www.symbaloo.com/mix/recopilacion-de-contenido-tnjj" title="enlaces que el/la docente utiliza en el día a día en la gestión de su aula." target="_blank" rel="noopener">https://www.symbaloo.com/mix/recopilacion-de-contenido-tnjj</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777931455679-4b0nqnuwl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Enlaces con herramientas, apps, tutoriales, que el/la docente utiliza en el día a día en la gestión de su aula.</p>\n<p><a href=\"https://www.symbaloo.com/mix/recopilacion-de-contenido-tnjj\" title=\"enlaces que el/la docente utiliza en el día a día en la gestión de su aula.\" target=\"_blank\" rel=\"noopener\">https://www.symbaloo.com/mix/recopilacion-de-contenido-tnjj</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movrhrzs-6z9idexv8</odePageId>
+      <odeBlockId>block-1777931622437-0a4mj5k7f</odeBlockId>
+      <blockName>herramientas de curación de contenidos para el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzs-6z9idexv8</odePageId>
+          <odeBlockId>block-1777931622437-0a4mj5k7f</odeBlockId>
+          <odeIdeviceId>idevice-1777931622434-jex549fl7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Enlaces que he seleccionado con tutoriales, vídeos o recursos que necesitará mi alumnado para hacer esta situación de aprendizaje:</p>
+<p><a href="https://padlet.com/inmadpp/recopilacion-de-contenidos-jm2cwco55tvemm8g/slideshow" target="_blank" rel="noopener" title="">https://padlet.com/inmadpp/recopilacion-de-contenidos-jm2cwco55tvemm8g/slideshow</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777931622434-jex549fl7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Enlaces que he seleccionado con tutoriales, vídeos o recursos que necesitará mi alumnado para hacer esta situación de aprendizaje:</p>\n<p><a href=\"https://padlet.com/inmadpp/recopilacion-de-contenidos-jm2cwco55tvemm8g/slideshow\" target=\"_blank\" rel=\"noopener\" title=\"\">https://padlet.com/inmadpp/recopilacion-de-contenidos-jm2cwco55tvemm8g/slideshow</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzu-nzu9lskhb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Linea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzu-nzu9lskhb</odePageId>
+      <odeBlockId>block-1778014273018-a3lzw9k8c</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzu-nzu9lskhb</odePageId>
+          <odeBlockId>block-1778014273018-a3lzw9k8c</odeBlockId>
+          <odeIdeviceId>idevice-1778014273015-2lczfkk0v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="{{context_path}}/content/resources/mapa_mental_abejas (3).pdf" title="mapa_mental_abejas (3).pdf" target="_blank" rel="noopener">{{context_path}}/content/resources/mapa_mental_abejas (3).pdf</a></p>
+<p>MAPA MENTAL: PROYECTO LAS ABEJAS (4 AÑOS)</p>
+<p>Producto final: Mural colaborativo 'Salvemos a las abejas'</p>
+<p>- Sesión 1: Descubrimos las abejas Tarea: ver vídeo corto y comentar Agrupamiento: gran grupo Espacio: asamblea</p>
+<p>Recursos: tablet, proyector</p>
+<p>- Sesión 2: Conflictos en la colmena</p>
+<p>Tarea: juego de roles + semáforo de las abejas Agrupamiento: pequeño grupo</p>
+<p>Espacio: aula</p>
+<p>Recursos: tarjetas, semáforo</p>
+<p>- Sesión 3: Cuidamos a las abejas Tarea: clasificar acciones buenas/malas Agrupamiento: gran grupo</p>
+<p>Espacio: aula</p>
+<p>Recursos: panel, imágenes</p>
+<p>- Sesión 4: Exploradores digitales</p>
+<p>Tarea: uso de tablet para ver imágenes/juegos Agrupamiento: parejas</p>
+<p>Espacio: rincón TIC Recursos: tablet</p>
+<p>- Sesión 5: Producto final Tarea: mural colaborativo Agrupamiento: pequeño grupo Espacio: aula</p>
+<p>Recursos: cartulina, pinturas</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778014273015-2lczfkk0v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"{{context_path}}/content/resources/mapa_mental_abejas (3).pdf\" title=\"mapa_mental_abejas (3).pdf\" target=\"_blank\" rel=\"noopener\">{{context_path}}/content/resources/mapa_mental_abejas (3).pdf</a></p>\n<p>MAPA MENTAL: PROYECTO LAS ABEJAS (4 AÑOS)</p>\n<p>Producto final: Mural colaborativo 'Salvemos a las abejas'</p>\n<p>- Sesión 1: Descubrimos las abejas Tarea: ver vídeo corto y comentar Agrupamiento: gran grupo Espacio: asamblea</p>\n<p>Recursos: tablet, proyector</p>\n<p>- Sesión 2: Conflictos en la colmena</p>\n<p>Tarea: juego de roles + semáforo de las abejas Agrupamiento: pequeño grupo</p>\n<p>Espacio: aula</p>\n<p>Recursos: tarjetas, semáforo</p>\n<p>- Sesión 3: Cuidamos a las abejas Tarea: clasificar acciones buenas/malas Agrupamiento: gran grupo</p>\n<p>Espacio: aula</p>\n<p>Recursos: panel, imágenes</p>\n<p>- Sesión 4: Exploradores digitales</p>\n<p>Tarea: uso de tablet para ver imágenes/juegos Agrupamiento: parejas</p>\n<p>Espacio: rincón TIC Recursos: tablet</p>\n<p>- Sesión 5: Producto final Tarea: mural colaborativo Agrupamiento: pequeño grupo Espacio: aula</p>\n<p>Recursos: cartulina, pinturas</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzu-4ctypdt05</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzv-vf0u7v5gd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzv-vf0u7v5gd</odePageId>
+      <odeBlockId>block-1778014334249-3cz6jxfdy</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzv-vf0u7v5gd</odePageId>
+          <odeBlockId>block-1778014334249-3cz6jxfdy</odeBlockId>
+          <odeIdeviceId>idevice-1778014334247-hi3n47107</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="{{context_path}}/content/resources/instrumentos de evaluación (1).pdf" title="instrumentos de evaluación (1).pdf" target="_blank" rel="noopener">{{context_path}}/content/resources/instrumentos de evaluación (1).pdf</a></p>
+<p>Instrumentos de evaluación Proyecto “Salvemos a las Abejas”</p>
+<p>1.   Lista de cotejo (observación directa)<br />Qué evaluarán en cada momento:<br />●            Sesión 1 – Descubrimos:<br /> </p>
+<p>○            Observa si el alumnado presta atención al vídeo o imágenes de las abejas</p>
+<p> </p>
+<p>○            Si responde preguntas y comenta lo que ve</p>
+<p> </p>
+<p>●            Sesión 2 – Convivimos:<br /> </p>
+<p>○            Participa en el juego de roles de la colmena</p>
+<p> </p>
+<p>○            Identifica emociones propias y ajenas</p>
+<p> </p>
+<p>○            Propone soluciones ante conflictos simples</p>
+<p> </p>
+<p>●            Sesión 3 – Cuidamos:<br /> </p>
+<p>○            Reconoce acciones positivas y negativas para las abejas</p>
+<p> </p>
+<p>○            Clasifica correctamente imágenes o acciones en el panel</p>
+<p> </p>
+<p>●            Sesión 4 – Exploramos:<br /> </p>
+<p>○            Interactúa con la tablet de manera guiada</p>
+<p> </p>
+<p>○            Señala, toca y reconoce imágenes o juegos</p>
+<p> </p>
+<p>●            Sesión 5 – Creamos:<br /> </p>
+<p>○            Colabora en el mural final</p>
+<p> </p>
+<p>○            Aplica lo aprendido sobre cuidado y convivencia</p>
+<p>●            Observación directa del alumnado durante cada sesión</p>
+<p> </p>
+<p>●            Registro en una tabla simple de cotejo: Sí / En proceso / No</p>
+<p> </p>
+<p> </p>
+<p>Tratamiento de variables:<br />●            Diversidad de ritmos: algunos niños necesitan más apoyo; se registrará si requieren ayuda extra</p>
+<p> </p>
+<p>●            Atención fluctuante: se anota participación parcial</p>
+<p> </p>
+<p>●            Posibles ausencias: se tendrá en cuenta para complementar observaciones en otras sesiones</p>
+<p> </p>
+<p> </p>
+<p>Análisis de los datos:<br />●            Permite identificar fortalezas y dificultades de cada niño</p>
+<p> </p>
+<p>●            Facilita ajustar actividades futuras según necesidades individuales</p>
+<p> </p>
+<p>●            Sirve para retroalimentación más que para calificación estricta</p>
+<p> </p>
+<p> </p>
+<p><br /></p>
+<p> <br /> <br /> </p>
+<p><br /></p>
+<p> </p>
+<p>2.   Diana de evaluación (auto-evaluación visual)<br />Qué evaluarán en cada momento:<br />●            Aspectos del producto final y proceso:</p>
+<p> </p>
+<p>○            He cuidado a las abejas (criterio 3.1)</p>
+<p> </p>
+<p>○            He ayudado a mis compañeros (criterio 4.4)</p>
+<p> </p>
+<p>○            He usado la tablet (criterio 1.3)</p>
+<p> </p>
+<p>○            He aprendido cosas nuevas (criterio general de comprensión)</p>
+<p> </p>
+<p>●            Se hace al final del proyecto de manera guiada por el docente.</p>
+<p>●            Cada niño coloca un marcador en la diana según su percepción</p>
+<p> </p>
+<p>●            Se registran los resultados en una tabla resumida</p>
+<p> </p>
+<p> </p>
+<p>Tratamiento de variables:<br />●            Comprender que la percepción puede variar según confianza o autoestima</p>
+<p> </p>
+<p>●            Guiar a los niños para interpretar los niveles de la diana correctamente</p>
+<p> </p>
+<p>●            Usar la observación complementaria si la autoevaluación no es clara</p>
+<p> </p>
+<p> </p>
+<p>Análisis de los datos:<br />●            Permite comparar la percepción de los niños con la observación directa</p>
+<p> </p>
+<p>●            Ayuda a reflexionar sobre los logros y aprendizajes vividos</p>
+<p> </p>
+<p>●            Sirve para planificar futuras actividades de mejora y reforzar aspectos socioemocionales</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778014334247-hi3n47107","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"{{context_path}}/content/resources/instrumentos de evaluación (1).pdf\" title=\"instrumentos de evaluación (1).pdf\" target=\"_blank\" rel=\"noopener\">{{context_path}}/content/resources/instrumentos de evaluación (1).pdf</a></p>\n<p>Instrumentos de evaluación Proyecto “Salvemos a las Abejas”</p>\n<p>1.   Lista de cotejo (observación directa)<br />Qué evaluarán en cada momento:<br />●            Sesión 1 – Descubrimos:<br /> </p>\n<p>○            Observa si el alumnado presta atención al vídeo o imágenes de las abejas</p>\n<p> </p>\n<p>○            Si responde preguntas y comenta lo que ve</p>\n<p> </p>\n<p>●            Sesión 2 – Convivimos:<br /> </p>\n<p>○            Participa en el juego de roles de la colmena</p>\n<p> </p>\n<p>○            Identifica emociones propias y ajenas</p>\n<p> </p>\n<p>○            Propone soluciones ante conflictos simples</p>\n<p> </p>\n<p>●            Sesión 3 – Cuidamos:<br /> </p>\n<p>○            Reconoce acciones positivas y negativas para las abejas</p>\n<p> </p>\n<p>○            Clasifica correctamente imágenes o acciones en el panel</p>\n<p> </p>\n<p>●            Sesión 4 – Exploramos:<br /> </p>\n<p>○            Interactúa con la tablet de manera guiada</p>\n<p> </p>\n<p>○            Señala, toca y reconoce imágenes o juegos</p>\n<p> </p>\n<p>●            Sesión 5 – Creamos:<br /> </p>\n<p>○            Colabora en el mural final</p>\n<p> </p>\n<p>○            Aplica lo aprendido sobre cuidado y convivencia</p>\n<p>●            Observación directa del alumnado durante cada sesión</p>\n<p> </p>\n<p>●            Registro en una tabla simple de cotejo: Sí / En proceso / No</p>\n<p> </p>\n<p> </p>\n<p>Tratamiento de variables:<br />●            Diversidad de ritmos: algunos niños necesitan más apoyo; se registrará si requieren ayuda extra</p>\n<p> </p>\n<p>●            Atención fluctuante: se anota participación parcial</p>\n<p> </p>\n<p>●            Posibles ausencias: se tendrá en cuenta para complementar observaciones en otras sesiones</p>\n<p> </p>\n<p> </p>\n<p>Análisis de los datos:<br />●            Permite identificar fortalezas y dificultades de cada niño</p>\n<p> </p>\n<p>●            Facilita ajustar actividades futuras según necesidades individuales</p>\n<p> </p>\n<p>●            Sirve para retroalimentación más que para calificación estricta</p>\n<p> </p>\n<p> </p>\n<p><br /></p>\n<p> <br /> <br /> </p>\n<p><br /></p>\n<p> </p>\n<p>2.   Diana de evaluación (auto-evaluación visual)<br />Qué evaluarán en cada momento:<br />●            Aspectos del producto final y proceso:</p>\n<p> </p>\n<p>○            He cuidado a las abejas (criterio 3.1)</p>\n<p> </p>\n<p>○            He ayudado a mis compañeros (criterio 4.4)</p>\n<p> </p>\n<p>○            He usado la tablet (criterio 1.3)</p>\n<p> </p>\n<p>○            He aprendido cosas nuevas (criterio general de comprensión)</p>\n<p> </p>\n<p>●            Se hace al final del proyecto de manera guiada por el docente.</p>\n<p>●            Cada niño coloca un marcador en la diana según su percepción</p>\n<p> </p>\n<p>●            Se registran los resultados en una tabla resumida</p>\n<p> </p>\n<p> </p>\n<p>Tratamiento de variables:<br />●            Comprender que la percepción puede variar según confianza o autoestima</p>\n<p> </p>\n<p>●            Guiar a los niños para interpretar los niveles de la diana correctamente</p>\n<p> </p>\n<p>●            Usar la observación complementaria si la autoevaluación no es clara</p>\n<p> </p>\n<p> </p>\n<p>Análisis de los datos:<br />●            Permite comparar la percepción de los niños con la observación directa</p>\n<p> </p>\n<p>●            Ayuda a reflexionar sobre los logros y aprendizajes vividos</p>\n<p> </p>\n<p>●            Sirve para planificar futuras actividades de mejora y reforzar aspectos socioemocionales</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzv-b4i0iav8o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzv-b4i0iav8o</odePageId>
+      <odeBlockId>block-1778014441022-z9k1iq2u5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzv-b4i0iav8o</odePageId>
+          <odeBlockId>block-1778014441022-z9k1iq2u5</odeBlockId>
+          <odeIdeviceId>idevice-1778014441020-sjpeuq6ta</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1DEFV2zfgGHmFk8LrGEEwpMlNIC6G9nPU/edit" target="_blank" rel="noopener" title="">https://docs.google.com/document/d/1DEFV2zfgGHmFk8LrGEEwpMlNIC6G9nPU/edit</a></p>
+<p>Descripción general<br />La presente Situación de Aprendizaje, titulada “SOS Abejas en extinción”, está dirigida al alumnado de Educación infantil y tiene como finalidad concienciar sobre la importancia de las abejas en el equilibrio de los ecosistemas y el mantenimiento de la biodiversidad.<br />A través de metodologías activas, el alumnado investigará, analizará y propondrá soluciones relacionadas con la protección de las abejas, desarrollando competencias clave y actitudes responsables hacia el medio ambiente.</p>
+<p> <br />Objetivos<br />Comprender el papel de las abejas en los ecosistemas.<br />Identificar las causas de su desaparición.<br />Desarrollar actitudes de respeto hacia el medio ambiente.<br />Fomentar el trabajo cooperativo y la creatividad.<br /> <br />Metodología<br />Se empleará una metodología activa y participativa basada en el aprendizaje cooperativo, el aprendizaje basado en proyectos (ABP) y el uso de recursos digitales.</p>
+<p>Se atenderá a la diversidad del alumnado aplicando los principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo diferentes formas de acceso a la información, participación y expresión.</p>
+<p> <br />Relación de actividades y criterios de evaluación<br />Actividad: Investigación sobre las abejas<br />Criterio de evaluación: Busca, selecciona y comprende información relevante sobre el medio natural.</p>
+<p>Actividad: Análisis de causas<br />Criterio de evaluación: Identifica problemas medioambientales y sus consecuencias.</p>
+<p>Actividad: Trabajo en grupo<br />Criterio de evaluación: Participa de forma activa y respeta las normas del trabajo cooperativo.</p>
+<p>Actividad: Elaboración del producto final<br />Criterio de evaluación: Expresa ideas de forma creativa utilizando diferentes formatos.</p>
+<p>Actividad: Exposición oral<br />Criterio de evaluación: Comunica información de forma clara y organizada.</p>
+<p> <br />Atención a la diversidad<br />Se plantearán actividades con distintos niveles de dificultad, apoyos visuales y trabajo cooperativo para facilitar la inclusión de todo el alumnado.</p>
+<p> <br />Recursos<br />Ordenadores o tablets<br />Acceso a internet<br />Material audiovisual<br />Herramientas digitales</p>
+<p>Libros y cuentos<br /> <br />Observaciones para el profesorado<br />Se recomienda guiar al alumnado en la búsqueda de información fiable y fomentar el respeto hacia el medio ambiente mediante actividades prácticas y reflexivas.</p>
+<p><br /> <br /> <br /> <br /> <br /> <br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778014441020-sjpeuq6ta","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1DEFV2zfgGHmFk8LrGEEwpMlNIC6G9nPU/edit\" target=\"_blank\" rel=\"noopener\" title=\"\">https://docs.google.com/document/d/1DEFV2zfgGHmFk8LrGEEwpMlNIC6G9nPU/edit</a></p>\n<p>Descripción general<br />La presente Situación de Aprendizaje, titulada “SOS Abejas en extinción”, está dirigida al alumnado de Educación infantil y tiene como finalidad concienciar sobre la importancia de las abejas en el equilibrio de los ecosistemas y el mantenimiento de la biodiversidad.<br />A través de metodologías activas, el alumnado investigará, analizará y propondrá soluciones relacionadas con la protección de las abejas, desarrollando competencias clave y actitudes responsables hacia el medio ambiente.</p>\n<p> <br />Objetivos<br />Comprender el papel de las abejas en los ecosistemas.<br />Identificar las causas de su desaparición.<br />Desarrollar actitudes de respeto hacia el medio ambiente.<br />Fomentar el trabajo cooperativo y la creatividad.<br /> <br />Metodología<br />Se empleará una metodología activa y participativa basada en el aprendizaje cooperativo, el aprendizaje basado en proyectos (ABP) y el uso de recursos digitales.</p>\n<p>Se atenderá a la diversidad del alumnado aplicando los principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo diferentes formas de acceso a la información, participación y expresión.</p>\n<p> <br />Relación de actividades y criterios de evaluación<br />Actividad: Investigación sobre las abejas<br />Criterio de evaluación: Busca, selecciona y comprende información relevante sobre el medio natural.</p>\n<p>Actividad: Análisis de causas<br />Criterio de evaluación: Identifica problemas medioambientales y sus consecuencias.</p>\n<p>Actividad: Trabajo en grupo<br />Criterio de evaluación: Participa de forma activa y respeta las normas del trabajo cooperativo.</p>\n<p>Actividad: Elaboración del producto final<br />Criterio de evaluación: Expresa ideas de forma creativa utilizando diferentes formatos.</p>\n<p>Actividad: Exposición oral<br />Criterio de evaluación: Comunica información de forma clara y organizada.</p>\n<p> <br />Atención a la diversidad<br />Se plantearán actividades con distintos niveles de dificultad, apoyos visuales y trabajo cooperativo para facilitar la inclusión de todo el alumnado.</p>\n<p> <br />Recursos<br />Ordenadores o tablets<br />Acceso a internet<br />Material audiovisual<br />Herramientas digitales</p>\n<p>Libros y cuentos<br /> <br />Observaciones para el profesorado<br />Se recomienda guiar al alumnado en la búsqueda de información fiable y fomentar el respeto hacia el medio ambiente mediante actividades prácticas y reflexivas.</p>\n<p><br /> <br /> <br /> <br /> <br /> <br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movrhrzw-7hdmh2ibi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movrhrzw-7hdmh2ibi</odePageId>
+      <odeBlockId>block-1778014926776-zvou1rubn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movrhrzw-7hdmh2ibi</odePageId>
+          <odeBlockId>block-1778014926776-zvou1rubn</odeBlockId>
+          <odeIdeviceId>idevice-1778014926774-ojfnfqcx8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Inmaculada de Posada Portillo<br />Título: SOS Abejas en extinción<br />Descripción: Recurso educativo digital diseñado con eXeLearning que aborda la importancia de las abejas, su papel en los ecosistemas y la necesidad de su protección mediante una situación de aprendizaje dirigida a Educación infantil.<br />Licencia: Creative Commons CC BY-SA 4.0<br />Año: 2026</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778014926774-ojfnfqcx8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Inmaculada de Posada Portillo<br />Título: SOS Abejas en extinción<br />Descripción: Recurso educativo digital diseñado con eXeLearning que aborda la importancia de las abejas, su papel en los ecosistemas y la necesidad de su protección mediante una situación de aprendizaje dirigida a Educación infantil.<br />Licencia: Creative Commons CC BY-SA 4.0<br />Año: 2026</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
